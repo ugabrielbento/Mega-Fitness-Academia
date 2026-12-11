@@ -6,10 +6,7 @@ import logo132 from "../assets/logo-132.webp";
 import { MENSAGEM_GERAL } from "../data";
 import { WhatsAppButton } from "./WhatsAppButton";
 
-const LINKS = [
-  { href: "#inicio", label: "Início", ativo: true },
-  { href: "#contato", label: "Contato", ativo: false },
-];
+const LINKS = [{ href: "#inicio", label: "Início", ativo: true }];
 
 export function Header() {
   const [aberto, setAberto] = useState(false);
