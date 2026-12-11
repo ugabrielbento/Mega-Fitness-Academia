@@ -3,7 +3,7 @@
 Landing page de matrícula da Mega Fitness Academia (Crateús — CE): hero cinematográfico,
 três planos com envio direto ao WhatsApp e localização com Google Maps.
 
-**No ar:** https://ugabrielbento.github.io/mega-fitness-academia/
+**No ar:** https://ugabrielbento.github.io/Mega-Fitness-Academia/
 
 - **Site:** React + Vite + TypeScript + Tailwind CSS + Motion (Framer Motion) + Lucide.
   Código em [`site/`](site).
@@ -47,12 +47,12 @@ pré-preenchida (`encodeURIComponent`).
 
 O deploy é automático: todo push em `main` roda `.github/workflows/pages.yml` (build em
 `site/` + publicação no GitHub Pages). O site fica em
-`https://ugabrielbento.github.io/mega-fitness-academia/`.
+`https://ugabrielbento.github.io/Mega-Fitness-Academia/`.
 
 Para outra hospedagem, rode `cd site && npm run build` e publique `site/dist/` — os
 caminhos são relativos, então funciona em subpasta.
 
-Se usar um domínio próprio, troque a URL `https://ugabrielbento.github.io/mega-fitness-academia/`
+Se usar um domínio próprio, troque a URL `https://ugabrielbento.github.io/Mega-Fitness-Academia/`
 em `site/index.html` (canonical, `og:url`, `og:image`, `twitter:image`, JSON-LD),
 `site/public/robots.txt` e `site/public/sitemap.xml`. A `og:image` precisa ser absoluta.
 

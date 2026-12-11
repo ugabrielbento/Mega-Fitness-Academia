@@ -1,4 +1,4 @@
 ﻿User-agent: *
 Allow: /
 
-Sitemap: https://ugabrielbento.github.io/mega-fitness-academia/sitemap.xml
+Sitemap: https://ugabrielbento.github.io/Mega-Fitness-Academia/sitemap.xml
