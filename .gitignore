@@ -4,3 +4,4 @@ dist/
 lh-*.json
 *.local
 tmp-*.svg
+.serena/
