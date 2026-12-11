@@ -3,6 +3,8 @@
 Landing page de matrícula da Mega Fitness Academia (Crateús — CE): hero cinematográfico,
 três planos com envio direto ao WhatsApp e localização com Google Maps.
 
+**No ar:** https://ugabrielbento.github.io/mega-fitness-academia/
+
 - **Site:** React + Vite + TypeScript + Tailwind CSS + Motion (Framer Motion) + Lucide.
   Código em [`site/`](site).
 - **Design:** protótipo desktop/mobile, fundamentos e estados de interação documentados em
@@ -43,14 +45,16 @@ pré-preenchida (`encodeURIComponent`).
 
 ## Publicar
 
-1. `cd site && npm run build`.
-2. Publique `site/dist/` (GitHub Pages, Netlify, Vercel, Cloudflare Pages ou qualquer
-   hospedagem estática). O `vite.config.ts` usa caminhos relativos, então funciona em
-   subpasta.
-3. Troque a URL de exemplo `https://ugabrielbento.github.io/mega-fitness-academia/` pela
-   definitiva em `site/index.html` (canonical, `og:url`, `og:image`, `twitter:image`,
-   JSON-LD), `site/public/robots.txt` e `site/public/sitemap.xml`. A `og:image` precisa ser
-   absoluta para o card do WhatsApp.
+O deploy é automático: todo push em `main` roda `.github/workflows/pages.yml` (build em
+`site/` + publicação no GitHub Pages). O site fica em
+`https://ugabrielbento.github.io/mega-fitness-academia/`.
+
+Para outra hospedagem, rode `cd site && npm run build` e publique `site/dist/` — os
+caminhos são relativos, então funciona em subpasta.
+
+Se usar um domínio próprio, troque a URL `https://ugabrielbento.github.io/mega-fitness-academia/`
+em `site/index.html` (canonical, `og:url`, `og:image`, `twitter:image`, JSON-LD),
+`site/public/robots.txt` e `site/public/sitemap.xml`. A `og:image` precisa ser absoluta.
 
 ## Qualidade medida (local, build de produção)
 
@@ -66,8 +70,10 @@ sem CDN, então números reais variam com a hospedagem.
 
 ## Pendências
 
-- **Confirmar endereço e cidade** (Avenida Adalberto Frota, 1428 — Crateús/CE) antes de publicar.
-- Salvar o protótipo do Pencil em `design/mega-fitness.fig` (o app ainda não autorizou
-  escrita por MCP neste diretório).
+- **Confirmar endereço e cidade** (Avenida Adalberto Frota, 1428 — Crateús/CE): está no ar e
+  também no Schema.org; corrigir em `site/src/data.ts` e `site/index.html` se necessário.
+- O protótipo do Pencil (`design/mega-fitness.fig`) precisa ser salvo uma vez no app: a
+  permissão de escrita para esse caminho já está registrada, mas o app em execução não
+  recarregou a lista.
 - As fotos dos atletas são ilustrativas (recorte do pôster aprovado) e estão identificadas
   como tal na página.
