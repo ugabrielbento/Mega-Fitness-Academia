@@ -29,8 +29,12 @@ emblem = logo.crop((200, 0, 745, 545)).resize((180, 180), Image.LANCZOS)
 emblem.resize((64, 64), Image.LANCZOS).save(f"{PUB}/favicon.png")
 emblem.save(f"{PUB}/apple-touch-icon.png")
 
-# OG: poster aprovado (contém a landing inteira) em 1200x675
+# Card de compartilhamento: 1200x630 (mesmo padrão dos outros projetos), JPG < 300 KB,
+# com o ano no nome — os scrapers guardam o preview por URL e ignoram conteúdo novo
+# com o mesmo nome.
 poster = Image.open("C:/Users/User/Documents/Mega Fitness Academia/c8cf8d7c-c8a7-498f-95a0-3e20cd7446ae.png").convert("RGB")
-og = poster.resize((1200, round(poster.height * 1200 / poster.width)), Image.LANCZOS).crop((0, 0, 1200, 675))
-og.save(f"{PUB}/og.jpg", "JPEG", quality=84, optimize=True, progressive=True)
-print("og", og.size, os.path.getsize(f"{PUB}/og.jpg") // 1024, "KB")
+cartao = Image.new("RGB", (1200, 630), (8, 8, 8))
+arte = poster.resize((round(poster.width * 630 / poster.height), 630), Image.LANCZOS)
+cartao.paste(arte, ((1200 - arte.width) // 2, 0))
+cartao.save(f"{PUB}/social-mega-fitness-2026.jpg", "JPEG", quality=84, optimize=True, progressive=True)
+print("card", cartao.size, os.path.getsize(f"{PUB}/social-mega-fitness-2026.jpg") // 1024, "KB")
