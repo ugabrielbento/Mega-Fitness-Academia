@@ -44,7 +44,7 @@ React/Vite bater 1:1 com o protótipo.
 - Planos: mensal 70, semestral 60 (economize R$ 60 em 6 meses), trimestral 65
   (economize R$ 15 em 3 meses). Sem taxas, multas ou benefícios inventados.
 - WhatsApp (88) 99211-9915 → `https://wa.me/5588992119915`, mensagens por plano.
-- Endereço: Avenida Adalberto Frota, 1428 — Crateús/CE (confirmar antes de publicar).
+- Endereço: Av. Dr. Edilberto Frota, 1428 — Fátima II, Crateús/CE.
 - Maps: `https://www.google.com/maps/search/?api=1&query=Avenida+Adalberto+Frota+1428+Crateus+CE`.
 - Nota discreta "Imagens ilustrativas" em cada tela.
 

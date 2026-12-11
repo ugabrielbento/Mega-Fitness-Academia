@@ -1,8 +1,11 @@
 export const WHATSAPP = "5588992119915";
 export const TELEFONE = "(88) 99211-9915";
 export const MAPS_URL =
-  "https://www.google.com/maps/search/?api=1&query=Avenida+Adalberto+Frota+1428+Crateus+CE";
-export const ENDERECO = { linha1: "Avenida Adalberto Frota, 1428", linha2: "Crateús — Ceará" };
+  "https://www.google.com/maps/search/?api=1&query=Av.+Dr.+Edilberto+Frota+1428+-+Fatima+II,+Crateus+-+CE";
+export const ENDERECO = {
+  linha1: "Av. Dr. Edilberto Frota, 1428",
+  linha2: "Fátima II — Crateús, Ceará",
+};
 
 export const MENSAGEM_GERAL =
   "Olá! Gostaria de saber mais sobre os planos da Mega Fitness Academia.";

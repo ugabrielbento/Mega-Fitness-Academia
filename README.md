@@ -70,8 +70,8 @@ sem CDN, então números reais variam com a hospedagem.
 
 ## Pendências
 
-- **Confirmar endereço e cidade** (Avenida Adalberto Frota, 1428 — Crateús/CE): está no ar e
-  também no Schema.org; corrigir em `site/src/data.ts` e `site/index.html` se necessário.
+- **Endereço confirmado** (Av. Dr. Edilberto Frota, 1428 — Fátima II, Crateús/CE): está no ar
+  e no Schema.org; qualquer mudança futura sai de `site/src/data.ts` e `site/index.html`.
 - O protótipo do Pencil (`design/mega-fitness.fig`) precisa ser salvo uma vez no app: a
   permissão de escrita para esse caminho já está registrada, mas o app em execução não
   recarregou a lista.
