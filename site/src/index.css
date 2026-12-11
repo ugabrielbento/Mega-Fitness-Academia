@@ -1,0 +1,91 @@
+@import "./fonts.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-preto font-sans text-branco antialiased;
+  }
+  ::selection {
+    background: #ff7900;
+    color: #080808;
+  }
+  :focus-visible {
+    outline: 2px solid #ff7900;
+    outline-offset: 4px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .btn-cta {
+    background-image: linear-gradient(180deg, #ff8a1f 0%, #ee6c00 100%);
+  }
+  .btn-cta:hover {
+    background-image: linear-gradient(180deg, #ffa043 0%, #ff7a0c 100%);
+    box-shadow: 0 8px 24px rgba(255, 121, 0, 0.35);
+  }
+  .btn-cta:active {
+    background-image: linear-gradient(180deg, #e87200 0%, #d45f00 100%);
+  }
+  .regua {
+    background-image: linear-gradient(90deg, #ff790000 0%, #ff7900 18%, #ff7900 82%, #ff790000 100%);
+  }
+  .fade-base {
+    background-image: linear-gradient(180deg, #08080800 0%, #080808 100%);
+  }
+  .card-halo {
+    background: radial-gradient(
+      220px circle at var(--mx, 50%) var(--my, 50%),
+      rgba(255, 121, 0, 0.16),
+      transparent 70%
+    );
+  }
+  .reveal {
+    animation: subir 0.62s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+
+@keyframes subir {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    animation: aparecer 0.12s linear both;
+  }
+  @keyframes aparecer {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}

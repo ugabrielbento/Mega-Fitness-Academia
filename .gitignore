@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.vite/
+lh-*.json
+*.local
+tmp-*.svg
